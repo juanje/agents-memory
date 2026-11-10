@@ -137,7 +137,7 @@ def extract_field_from_index(project_index: str, field: str) -> str:
             # For stack: extract just the base name (e.g., "python" from "python (3.12)")
             # Strip annotations in parentheses or brackets
             if field == "Stack":
-                value = value.split("(")[0].split("[")[0].strip().split(",")[0].strip()
+                value = value.split("(")[0].split("[")[0].strip().split(",")[0].strip().lower()
             return value
     return ""
 
